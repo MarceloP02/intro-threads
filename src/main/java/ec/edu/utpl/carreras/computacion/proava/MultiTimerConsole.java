@@ -9,7 +9,7 @@ public class MultiTimerConsole {
         TimerTask timerB = new TimerTask("Temporizador B", 5);
         TimerTask timerC = new TimerTask("Temporizador C", 3);
 
-        Thread hiloA = new Thread(() -> timerA.run(), "Hilo-A");
+        Thread hiloA = new Thread(timerA::run, "Hilo-A");
         Thread hiloB = new Thread(() -> timerB.run(), "Hilo-B");
         Thread hiloC = new Thread(() -> timerC.run(), "Hilo-C");
 
